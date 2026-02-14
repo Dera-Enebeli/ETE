@@ -38,6 +38,7 @@ const Navbar: React.FC = () => {
     { href: '#home', label: 'Home' },
     { href: '#about', label: 'About' },
     { href: '#how-to-buy', label: 'How to Buy' },
+    { href: '#roadmap', label: 'Roadmap' },
   ];
 
   return (
@@ -446,91 +447,88 @@ const Roadmap: React.FC = () => {
   return (
     <section 
       id="roadmap" 
-      className="py-16 lg:py-24 relative bg-cover bg-center"
-      style={{ backgroundImage: "url('/public/ChatGPT Image Feb 14, 2026, 12_30_42 PM.png')" }}
+      className="py-16 lg:py-24 relative bg-gradient-to-b from-sky-900 via-purple-900 to-black"
     >
-      <div className="absolute inset-0 bg-black/50"></div>
       <div className="relative z-10 container mx-auto px-4">
-        <div className="text-center">
-          <h2 className="text-4xl md:text-6xl text-center mb-12 font-comic text-white inline-block px-8 py-4 rounded-2xl mx-auto shadow-2xl">
-            ROADMAP
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-6xl font-comic text-white inline-block px-8 py-4 rounded-2xl mx-auto shadow-2xl bg-gradient-to-r from-yellow-400 via-orange-500 to-red-500">
+            🗺️ ROADMAP
           </h2>
         </div>
         
-        {/* Stage 1 */}
-        <div className="mb-8 max-w-2xl mx-auto">
-          <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-t-2xl p-4">
-            <h3 className="text-2xl font-comic text-white text-center">Stage 1: Launch</h3>
+        {/* Road */}
+        <div className="relative max-w-4xl mx-auto">
+          {/* Road line */}
+          <div className="absolute left-1/2 transform -translate-x-1/2 top-0 bottom-0 w-4 bg-gray-700 rounded-full"></div>
+          <div className="absolute left-1/2 transform -translate-x-1/2 top-0 bottom-0 w-2 bg-yellow-400 dashed"></div>
+          
+          {/* Stage 1 - Left side */}
+          <div className="relative mb-12 flex items-center">
+            <div className="w-1/2 pr-12 text-right">
+              <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl p-6 shadow-xl border-4 border-white/20">
+                <h3 className="text-2xl font-comic text-white mb-4">🚀 Stage 1: Launch</h3>
+                <ul className="space-y-2 text-white/90 font-comic text-sm">
+                  <li>✓ Deploy Bluey on Base</li>
+                  <li>✓ Liquidity on DEX</li>
+                  <li>✓ Social media setup</li>
+                  <li>✓ Airdrops</li>
+                </ul>
+              </div>
+            </div>
+            {/* Milestone marker */}
+            <div className="absolute left-1/2 transform -translate-x-1/2 w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-2xl border-4 border-white shadow-lg z-10">
+              🚀
+            </div>
+            <div className="w-1/2"></div>
           </div>
-          <div className="bg-white/95 rounded-b-2xl p-6 shadow-xl">
-            <ul className="space-y-3">
-              <li className="flex items-start gap-3">
-                <span className="text-green-500 text-xl">✓</span>
-                <span className="text-gray-700 font-comic">Deploy Bluey token on Base</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-green-500 text-xl">✓</span>
-                <span className="text-gray-700 font-comic">Provide Liquidity on DEX (BaseSwap, Uniswap)</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-green-500 text-xl">✓</span>
-                <span className="text-gray-700 font-comic">Social media setup (X, Discord, Telegram)</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-green-500 text-xl">✓</span>
-                <span className="text-gray-700 font-comic">Initial airdrops for early adopters</span>
-              </li>
-            </ul>
-          </div>
-        </div>
 
-        {/* Stage 2 */}
-        <div className="mb-8 max-w-2xl mx-auto">
-          <div className="bg-gradient-to-r from-purple-600 to-pink-600 rounded-t-2xl p-4">
-            <h3 className="text-2xl font-comic text-white text-center">Stage 2: Growth</h3>
+          {/* Stage 2 - Right side */}
+          <div className="relative mb-12 flex items-center">
+            <div className="w-1/2"></div>
+            {/* Milestone marker */}
+            <div className="absolute left-1/2 transform -translate-x-1/2 w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center text-2xl border-4 border-white shadow-lg z-10">
+              📈
+            </div>
+            <div className="w-1/2 pl-12">
+              <div className="bg-gradient-to-l from-purple-600 to-pink-600 rounded-2xl p-6 shadow-xl border-4 border-white/20">
+                <h3 className="text-2xl font-comic text-white mb-4">📈 Stage 2: Growth</h3>
+                <ul className="space-y-2 text-white/90 font-comic text-sm">
+                  <li>📊 Staking & rewards</li>
+                  <li>🤝 Partnerships</li>
+                  <li>🎉 Community events</li>
+                </ul>
+              </div>
+            </div>
           </div>
-          <div className="bg-white/95 rounded-b-2xl p-6 shadow-xl">
-            <ul className="space-y-3">
-              <li className="flex items-start gap-3">
-                <span className="text-blue-500 text-xl">📈</span>
-                <span className="text-gray-700 font-comic">Staking & rewards system for holders</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-purple-500 text-xl">🤝</span>
-                <span className="text-gray-700 font-comic">Partnerships with Base projects & influencers</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-pink-500 text-xl">🎉</span>
-                <span className="text-gray-700 font-comic">Community engagement (meme contests, challenges)</span>
-              </li>
-            </ul>
-          </div>
-        </div>
 
-        {/* Stage 3 */}
-        <div className="mb-8 max-w-2xl mx-auto">
-          <div className="bg-gradient-to-r from-pink-600 to-orange-500 rounded-t-2xl p-4">
-            <h3 className="text-2xl font-comic text-white text-center">Stage 3: Expansion</h3>
+          {/* Stage 3 - Left side */}
+          <div className="relative mb-12 flex items-center">
+            <div className="w-1/2 pr-12 text-right">
+              <div className="bg-gradient-to-r from-pink-600 to-orange-500 rounded-2xl p-6 shadow-xl border-4 border-white/20">
+                <h3 className="text-2xl font-comic text-white mb-4">🎯 Stage 3: Expansion</h3>
+                <ul className="space-y-2 text-white/90 font-comic text-sm">
+                  <li>🚀 CEX Listings</li>
+                  <li>🗳️ Community DAO</li>
+                  <li>❤️ Charity initiatives</li>
+                </ul>
+              </div>
+            </div>
+            {/* Milestone marker */}
+            <div className="absolute left-1/2 transform -translate-x-1/2 w-12 h-12 bg-pink-500 rounded-full flex items-center justify-center text-2xl border-4 border-white shadow-lg z-10">
+              🎯
+            </div>
+            <div className="w-1/2"></div>
           </div>
-          <div className="bg-white/95 rounded-b-2xl p-6 shadow-xl">
-            <ul className="space-y-3">
-              <li className="flex items-start gap-3">
-                <span className="text-orange-500 text-xl">🚀</span>
-                <span className="text-gray-700 font-comic">DEX & CEX Listings for wider exposure</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-indigo-500 text-xl">🗳️</span>
-                <span className="text-gray-700 font-comic">Community DAO for voting on features</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-red-500 text-xl">❤️</span>
-                <span className="text-gray-700 font-comic">Charity & social initiatives (4% to causes)</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-teal-500 text-xl">🌐</span>
-                <span className="text-gray-700 font-comic">Ecosystem partnerships with Base projects</span>
-              </li>
-            </ul>
+
+          {/* Final Destination */}
+          <div className="relative flex items-center justify-center">
+            <div className="absolute left-1/2 transform -translate-x-1/2 top-0 bottom-0 w-4 bg-gray-700 rounded-full"></div>
+            <div className="bg-gradient-to-r from-yellow-400 via-orange-500 to-red-500 rounded-full p-8 shadow-2xl border-4 border-white animate-pulse">
+              <div className="text-center">
+                <div className="text-5xl mb-2">🌕</div>
+                <div className="text-2xl font-comic text-white font-bold">MOON</div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -637,26 +635,55 @@ const Contact: React.FC = () => {
 };
 
 const Footer: React.FC = () => {
-  const socialLinks: SocialLink[] = [
-    { id: 1, name: 'Facebook', image: '/PLACEHOLDER-social-facebook.jpg' },
-    { id: 2, name: 'Instagram', image: '/PLACEHOLDER-social-instagram.jpg' },
-    { id: 3, name: 'Twitter', image: '/PLACEHOLDER-social-twitter.jpg' },
-  ];
-
   return (
-    <footer className="bg-black text-white py-16 text-center">
+    <footer className="bg-black text-white py-12 text-center">
       <div className="container mx-auto px-4">
-        <div className="mb-8">
-          <p>&copy; © 2026 BLUEY. All Rights Reserved </p>
+        {/* Social Links */}
+        <div className="flex justify-center gap-8 mb-8">
+          <a 
+            href="https://x.com/bluey_on_base" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="w-16 h-16 bg-gradient-to-br from-gray-800 to-gray-900 rounded-full flex items-center justify-center text-3xl hover:scale-125 transition-transform border-2 border-gray-600 hover:border-white"
+          >
+            𝕏
+          </a>
+          <a 
+            href="https://t.me/Blueyonbase_2" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-700 rounded-full flex items-center justify-center text-3xl hover:scale-125 transition-transform border-2 border-blue-400 hover:border-white"
+          >
+            ✈️
+          </a>
+          <a 
+            href="https://dexscreener.com/base/0x4a14c71ad42b821368ccce02a0685db0c4519987" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="w-16 h-16 bg-gradient-to-br from-green-500 to-green-700 rounded-full flex items-center justify-center text-3xl hover:scale-125 transition-transform border-2 border-green-400 hover:border-white"
+          >
+            📊
+          </a>
+          <a 
+            href="https://www.dextools.io/app/base/pair-explorer/0x4a14c71ad42b821368ccce02a0685db0c4519987?t=1756909166259" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="w-16 h-16 bg-gradient-to-br from-yellow-500 to-orange-600 rounded-full flex items-center justify-center text-3xl hover:scale-125 transition-transform border-2 border-yellow-400 hover:border-white"
+          >
+            📈
+          </a>
         </div>
-        <div className="flex justify-center gap-8 mt-8">
-          {socialLinks.map((link) => (
-            <div
-              key={link.id}
-              className="w-10 h-10 bg-contain bg-no-repeat bg-center rounded-full transition-transform hover:scale-110"
-              style={{ backgroundImage: `url('${link.image}')` }}
-            />
-          ))}
+        
+        {/* Contract Address */}
+        <div className="mb-8">
+          <p className="text-gray-400 text-sm mb-2">Contract:</p>
+          <div className="bg-gray-900/50 rounded-lg px-4 py-2 inline-block">
+            <span className="text-gray-300 font-mono text-sm">0x1ceF2e5591AeB84a90711fFa5B80663CF7075F84</span>
+          </div>
+        </div>
+        
+        <div className="">
+          <p>&copy; 2026 BLUEY. All Rights Reserved</p>
         </div>
       </div>
     </footer>
