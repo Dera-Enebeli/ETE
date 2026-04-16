@@ -1,7 +1,7 @@
 {
-  "name": "ete",
+  "name": "portfolio-website",
   "version": "1.0.0",
-  "description": "Equipment Tech Engineering & Procurement Ltd - Heavy Equipment Rental Website",
+  "description": "Portfolio website with TypeScript and Tailwind CSS",
   "main": "dist/index.js",
   "scripts": {
     "dev": "vite",
@@ -11,7 +11,6 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "framer-motion": "^12.35.2",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },

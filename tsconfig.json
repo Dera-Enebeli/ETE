@@ -17,6 +17,5 @@
     "noFallthroughCasesInSwitch": true
   },
   "include": ["src"],
-  "exclude": ["src/blueywebsite1.tsx", "src/blueywebsite2.tsx", "src/Bluey on base website.tsx"],
   "references": [{ "path": "./tsconfig.node.json" }]
 }

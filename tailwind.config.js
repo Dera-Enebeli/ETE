@@ -6,21 +6,13 @@ export default {
   ],
   theme: {
     extend: {
-      colors: {
-        primary: {
-          yellow: '#F2B705',
-          DEFAULT: '#F2B705',
-        },
-        construction: {
-          black: '#111111',
-          steel: '#2C2C2C',
-          gray: '#F5F5F5',
-        },
-      },
       fontFamily: {
-        heading: ['Oswald', 'sans-serif'],
-        body: ['Inter', 'sans-serif'],
-        sans: ['Inter', 'sans-serif'],
+        sans: ['-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'Roboto', '"Helvetica Neue"', 'Arial', 'sans-serif'],
+        comic: ['"Luckiest Guy"', '"Bangers"', 'cursive'],
+      },
+      backgroundImage: {
+        'hero-pattern': "url('/PLACEHOLDER-hero-background.jpg')",
+        'about-bg': "url('ChatGPT Image Feb 11, 2026, 02_47_26 PM.png')",
       },
     },
   },
